@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "copy-audit": {
-      "command": "npx",
-      "args": ["-y", "github:ltr-digital-solutions/mcp-copy-audit#v1.0.0"]
-    }
-  }
-}

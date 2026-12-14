@@ -35,7 +35,6 @@ The repository contains:
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` for Claude Code plugin/marketplace support.
 - `plugin.json`, `mcp.json` and `.agents/plugins/marketplace.json` for portable Agent Plugin/Codex-compatible hosts.
 - `skills/copy-audit/SKILL.md` as a standalone skill and bundled plugin component.
-- `.mcp.json` for compatible local MCP configuration.
 
 Plugin manifests launch `npx -y github:ltr-digital-solutions/mcp-copy-audit#v1.0.0` so they can run the compiled package. They do not promise acceptance into a public directory. Cloud-only clients that cannot start local processes are out of scope.
 

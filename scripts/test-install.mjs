@@ -72,7 +72,6 @@ try {
     "plugin.json",
     "mcp.json",
     ".claude-plugin/plugin.json",
-    ".mcp.json",
     "docs/METHODOLOGY.md",
     "README.es.md",
     "examples/audit.mjs",
