@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "copy-audit",
+  "version": "1.0.0",
+  "description": "Local evidence-led Spanish copy auditing with MCP and an editorial workflow"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "mcp-copy-audit",
+  "version": "1.0.0",
+  "description": "Local, evidence-led Spanish commercial copy auditing for MCP agents",
+  "type": "module",
+  "license": "MIT",
+  "author": "LTR Digital Solutions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ltr-digital-solutions/mcp-copy-audit.git"
+  },
+  "bin": {
+    "mcp-copy-audit": "dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "knowledge",
+    "skills",
+    "examples",
+    "assets",
+    "plugin.json",
+    "mcp.json",
+    ".claude-plugin",
+    ".mcp.json",
+    "README.es.md",
+    "docs",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run",
+    "lint": "eslint src tests scripts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
+    "benchmark": "npm run build && node scripts/benchmark.mjs",
+    "test:install": "npm run build && node scripts/test-install.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "22.19.1",
+    "eslint": "10.16.0",
+    "prettier": "3.10.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  }
+}

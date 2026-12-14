@@ -1,0 +1,12 @@
+{
+  "name": "ltr-copy-audit",
+  "owner": { "name": "LTR Digital Solutions" },
+  "plugins": [
+    {
+      "name": "copy-audit",
+      "source": "./",
+      "description": "Local evidence-led Spanish copy auditing",
+      "version": "1.0.0"
+    }
+  ]
+}

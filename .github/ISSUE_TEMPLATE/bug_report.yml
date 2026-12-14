@@ -1,0 +1,27 @@
+name: Bug report
+description: Report incorrect analysis, protocol, installation or documentation behavior
+labels: [bug]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or area
+      placeholder: audit_copy, installation, knowledge, documentation
+  - type: textarea
+    id: expected
+    validations:
+      required: true
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    validations:
+      required: true
+    attributes:
+      label: Actual behavior
+      description: Do not include private commercial copy. Use a short public example if possible.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows 11, Node 24.x, Claude Code version

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" role="img" aria-labelledby="title desc">
+  <title id="title">mcp-copy-audit</title>
+  <desc id="desc">LTR Digital Solutions. Evidence-led commercial copy auditing. Local MCP, Spanish first.</desc>
+  <rect width="960" height="180" fill="#111114"/>
+  <rect x="32" y="36" width="4" height="108" fill="#F4FF00"/>
+  <g font-family="Fira Code, monospace">
+    <text x="60" y="58" font-size="14" fill="#A855F7">LTR DIGITAL SOLUTIONS</text>
+    <text x="60" y="104" font-size="36" fill="#F5F5F5">mcp-copy-audit</text>
+    <text x="60" y="140" font-size="15" fill="#F5F5F5">Local analysis. Traceable evidence. Editorial judgment stays explicit.</text>
+  </g>
+</svg>

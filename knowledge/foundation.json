@@ -1,0 +1,953 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    {
+      "id": "ib-abismo",
+      "title": "Copywriting y email marketing con Isra Bravo",
+      "author": "Isra Bravo / ABISMOfm",
+      "url": "https://abismofm.com/que-es-copywriting-con-isra-bravo/",
+      "accessed": "2026-12-10",
+      "type": "interview",
+      "scope": "Extracto público leído: trayectoria, objetivo de acción, lenguaje corporativo, curiosidad y relación con la lista. Opiniones del entrevistado, no ensayos controlados."
+    },
+    {
+      "id": "ib-mir",
+      "title": "El tratamiento del copywriting actualmente es bastante superficial",
+      "author": "Isra Bravo / Marketing Insider Review",
+      "url": "https://marketinginsiderreview.com/entrevista-isra-bravo-copywriter/",
+      "accessed": "2026-12-10",
+      "type": "interview",
+      "scope": "Entrevista de 20/09/2022: público, producto, rechazo de fórmulas universales y mecanismos emocionales. Las cifras comerciales son declaraciones, no datos auditados."
+    },
+    {
+      "id": "ib-style",
+      "title": "Estilo Isra Bravo para sacar más de 25mil euros con un email",
+      "author": "Isra Bravo",
+      "url": "https://www.motivante.com/estilo-isra-bravo-para-sacar-mas-de-25mil-euros-con-un-email/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Artículo público leído: adaptación de voz por sector. No se valida la facturación declarada ni se accede a la lección privada anunciada."
+    },
+    {
+      "id": "ib-system",
+      "title": "Debería escribir 1 email a la semana",
+      "author": "Isra Bravo",
+      "url": "https://www.motivante.com/deberia-escribir-1-email-a-la-semana/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Artículo público leído: constancia como sistema, historias cotidianas y enlace comercial. No prueba que una frecuencia diaria sea óptima para todos."
+    },
+    {
+      "id": "ib-cold",
+      "title": "Los emails en frío",
+      "author": "Isra Bravo",
+      "url": "https://www.motivante.com/los-emails-en-frio/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Ejemplo público leído: anécdota, imagen mental, humor y transición a formación. La estructura privada de emails en frío no está disponible y no se reproduce."
+    },
+    {
+      "id": "halbert",
+      "title": "The Boron Letters, chapter 6",
+      "author": "Gary Halbert",
+      "url": "https://www.thegaryhalbertletter.com/Boron/TChapter6.htm",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Capítulo público: demanda y selección de mercado antes que ornamento del texto."
+    },
+    {
+      "id": "schwartz",
+      "title": "Breakthrough Advertising System",
+      "author": "Brian Kurtz, editor de Eugene Schwartz",
+      "url": "https://breakthroughadvertisingbook.com/",
+      "accessed": "2026-12-10",
+      "type": "publisher",
+      "scope": "Presentación pública editorial: deseo existente, conocimiento del comprador y sofisticación. No se ha consultado el libro completo."
+    },
+    {
+      "id": "ogilvy",
+      "title": "Quotations of David Ogilvy",
+      "author": "Ogilvy",
+      "url": "https://www.ogilvy.com/sites/g/files/dhpsjz106/files/pdfdocuments/O23_OGILVY75_Quotations%20of%20David%20Ogilvy_WEB_0.pdf",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Recopilación institucional: información frente a adjetivos, honestidad, investigación y testing. Sin reproducir citas extensas."
+    },
+    {
+      "id": "hopkins",
+      "title": "Scientific Advertising, chapter 15: Test campaigns",
+      "author": "Claude Hopkins, edición pública alojada por Drayton Bird",
+      "url": "https://draytonbird.com/wp-content/uploads/2012/08/Hopkins_Scientific_Advtg.pdf",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Capítulo de pruebas: contrastar opiniones con respuesta del mercado. Las generalizaciones históricas de resultados seguros no se adoptan."
+    },
+    {
+      "id": "caples",
+      "title": "What some famous copywriters taught me",
+      "author": "Drayton Bird sobre John Caples",
+      "url": "https://draytonbird.com/what-some-famous-copywriters-taught-me/",
+      "accessed": "2026-12-10",
+      "type": "secondary",
+      "scope": "Recuerdo de Bird del énfasis de Caples en testing; referencia bibliográfica Tested Advertising Methods. No lectura integral de ese libro."
+    },
+    {
+      "id": "sugarman",
+      "title": "The Adweek Copywriting Handbook",
+      "author": "Joseph Sugarman / Wiley",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/the-adweek-copywriting-handbook-the-ultimate-guide-to-writing-powerful-advertising-and-marketing-copy-from-one-of-america's-top-copywriters-p-9780470051245",
+      "accessed": "2026-12-10",
+      "type": "publisher",
+      "scope": "Descripción e índice públicos: primera frase, continuidad, curiosidad, preparación y revisión. No consulta íntegra del libro."
+    },
+    {
+      "id": "kennedy",
+      "title": "The Ultimate Sales Letter, 4th Edition",
+      "author": "Dan S. Kennedy / Adams Media",
+      "url": "https://www.simonandschuster.net/books/The-Ultimate-Sales-Letter-4th-Edition/Dan-S-Kennedy/9781440511417",
+      "accessed": "2026-12-10",
+      "type": "publisher",
+      "scope": "Ficha editorial: proceso por etapas, titulares, revisión y cartas de venta. No acredita técnicas concretas de objeciones o precio."
+    },
+    {
+      "id": "cialdini",
+      "title": "Seven Principles of Persuasion",
+      "author": "Robert Cialdini / Influence at Work",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Resumen oficial de reciprocidad, escasez, autoridad, consistencia, simpatía, prueba social y unidad; aplicación ética. No demuestra magnitudes universales de efecto."
+    },
+    {
+      "id": "bencivenga",
+      "title": "Gary Bencivenga’s Marketing Bullets: A Summary",
+      "author": "NordicCopy sobre Gary Bencivenga",
+      "url": "https://nordiccopy.com/gary-bencivengas-marketing-bullets-a-summary/",
+      "accessed": "2026-12-10",
+      "type": "secondary",
+      "scope": "Resumen público de Bullet 9: razones para elegir, creer y actuar. Las rutas históricas del archivo oficial devuelven ahora una página comercial, no el artículo original."
+    },
+    {
+      "id": "carlton",
+      "title": "Knockin’ ‘Em Off The Fence",
+      "author": "John Carlton",
+      "url": "https://www.john-carlton.com/2007/05/knockin-em-off-the-fence/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Artículo público: ventas más allá de fórmulas, propuesta hablada como base y facilidad de adquisición."
+    },
+    {
+      "id": "bird",
+      "title": "171 DM Questions: How can I get better creative work?",
+      "author": "Drayton Bird",
+      "url": "https://draytonbird.com/welcome-to-our-free-marketing-library/171-dm-questions-answered/171-dm-questions-how-can-i-get-better-creative-work/",
+      "accessed": "2026-12-10",
+      "type": "primary",
+      "scope": "Preguntas 148 y siguientes: investigación, oferta e incentivos sujetos a prueba y condiciones de garantía."
+    },
+    {
+      "id": "collier",
+      "title": "The Robert Collier Letter Book review",
+      "author": "Michael Gray / Profit Advisors sobre Robert Collier",
+      "url": "https://www.profitadvisors.com/collier.shtml",
+      "accessed": "2026-12-10",
+      "type": "secondary",
+      "scope": "Reseña pública: partir de las preocupaciones del lector; se trata como síntesis secundaria, no cita literal de Collier."
+    },
+    {
+      "id": "inflesz",
+      "title": "Validación de la Escala INFLESZ",
+      "author": "Barrio-Cantalejo et al., 2008",
+      "url": "https://scielo.isciii.es/scielo.php?pid=S1137-66272008000300004&script=sci_arttext",
+      "accessed": "2026-12-10",
+      "type": "research",
+      "scope": "210 publicaciones, fragmentos >=500 palabras, lectura en español. No validación para conversión, titulares ni clasificación de autoría."
+    }
+  ],
+  "principles": [
+    {
+      "id": "ib-action",
+      "name": "Escribir para una acción definida",
+      "description": "La acción buscada permite elegir qué información merece espacio. Una respuesta o una reunión pueden ser el paso útil; no todo mensaje necesita cerrar una venta inmediatamente.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Extracto: ¿Qué es el copywriting?",
+      "evidence": "documented",
+      "category": "strategy",
+      "tags": ["objetivo", "acción", "cta"],
+      "channels": ["all"],
+      "objectives": ["sale", "lead", "recovery"],
+      "audiences": ["all"],
+      "applications": ["Definir una acción observable antes de editar."],
+      "exceptions": ["Una newsletter de relación puede no pedir una compra."],
+      "problems": ["Texto entretenido sin propósito comercial claro."],
+      "misuse": ["Confundir acción con presión inmediata."],
+      "example": "Responde con el modelo de tu máquina y te confirmo si la pieza encaja.",
+      "counterexample": "Compra ahora, aunque solo querías consultar compatibilidad."
+    },
+    {
+      "id": "ib-research",
+      "name": "Conocer público y producto antes de fórmulas",
+      "description": "La pertinencia depende de entender qué compra el lector, qué vende realmente el producto y cómo presentarlo. Una plantilla no sustituye esa investigación.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-mir"],
+      "locator": "Respuesta sobre ámbitos del marketing digital",
+      "evidence": "documented",
+      "category": "research",
+      "tags": ["público", "producto", "contexto"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Pedir uso, situación de compra y límites de la oferta."
+      ],
+      "exceptions": [
+        "Si no hay datos, entregar auditoría parcial y preguntas, no inventar una persona."
+      ],
+      "problems": ["Argumentos genéricos o promesas irrelevantes."],
+      "misuse": ["Deducir deseos del público a partir de estereotipos."],
+      "example": "Para talleres con dos elevadores: organiza las citas sin duplicar horas.",
+      "counterexample": "Para cualquier persona que busque transformar su vida."
+    },
+    {
+      "id": "ib-concrete",
+      "name": "Sustancia frente a lenguaje intercambiable",
+      "description": "Las etiquetas corporativas pueden sonar correctas sin explicar una diferencia. Sustituirlas por acciones y detalles permite al lector juzgar el servicio; los detalles deben proceder de hechos suministrados.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Los errores más comunes al hacer copywriting",
+      "evidence": "documented",
+      "category": "clarity",
+      "tags": ["concreción", "corporativo", "adjetivos", "diferenciación"],
+      "channels": ["corporate", "landing", "email", "product"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Precisar entregable, destinatario y condiciones."],
+      "exceptions": [
+        "Un término corporativo necesario puede conservarse si se explica."
+      ],
+      "problems": ["Clichés", "Promesas genéricas"],
+      "misuse": ["Inventar cifras para parecer específico."],
+      "example": "Revisamos tus tres últimas facturas y señalamos los cargos duplicados.",
+      "counterexample": "Ofrecemos soluciones integrales con excelencia y compromiso."
+    },
+    {
+      "id": "ib-voice",
+      "name": "Adaptar la voz al negocio",
+      "description": "El estilo público de un autor no es una receta para sus clientes. La voz debe hacer comprensible y creíble la oferta ante ese lector, sin importar tics, tacos ni informalidad por defecto.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-style"],
+      "locator": "Contraste entre su lista personal y sectores de sus clientes",
+      "evidence": "documented",
+      "category": "voice",
+      "tags": ["tono", "marca", "naturalidad", "registro"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Conservar trato, tecnicismos útiles y formalidad de marca."
+      ],
+      "exceptions": [
+        "Una comunicación regulada puede exigir formulaciones no conversacionales."
+      ],
+      "problems": ["Imitación superficial de un copywriter."],
+      "misuse": ["Añadir vulgaridad como atajo de autenticidad."],
+      "example": "Le confirmamos la cita del martes. Si necesita cambiarla, responda a este correo.",
+      "counterexample": "Venga, colega, firma esa póliza de una vez."
+    },
+    {
+      "id": "ib-opening",
+      "name": "Dar al lector un motivo para empezar",
+      "description": "La apertura debe despertar una pregunta o interés relevante. Un comienzo llamativo que no se cumple consume confianza; el mecanismo de atención debe conectar con el contenido posterior.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Copywriting para podcast: titular y entrada",
+      "evidence": "documented",
+      "category": "attention",
+      "tags": ["titular", "apertura", "curiosidad"],
+      "channels": ["headline", "email", "ad", "article", "script"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Abrir una duda concreta que el texto pueda resolver."],
+      "exceptions": [
+        "Un aviso urgente de seguridad necesita claridad inmediata, no suspense."
+      ],
+      "problems": ["Introducción genérica", "Clickbait sin resolución"],
+      "misuse": ["Ocultar el asunto real del mensaje."],
+      "example": "La pieza encajaba. El fallo estaba en el cable que nadie había mirado.",
+      "counterexample": "No creerás lo que pasó: entra para descubrirlo todo."
+    },
+    {
+      "id": "ib-payoff",
+      "name": "Resolver la curiosidad creada",
+      "description": "La curiosidad mantiene la atención si existe una resolución útil. La promesa del titular crea una deuda informativa que debe pagarse en el contenido, no desplazarse indefinidamente.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Copywriting para podcast: generar curiosidad y resolverla",
+      "evidence": "documented",
+      "category": "attention",
+      "tags": ["curiosidad", "resolución", "titular"],
+      "channels": ["email", "headline", "script", "article"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Relacionar cada pregunta abierta con su respuesta."],
+      "exceptions": [
+        "Una serie puede aplazar una resolución si anuncia honestamente el siguiente episodio."
+      ],
+      "problems": ["Promesa incumplida del asunto."],
+      "misuse": ["Dejar huecos de información básica de compra."],
+      "example": "El sobrecoste venía de la tarifa nocturna. Aquí tienes cómo identificarla.",
+      "counterexample": "El secreto está a un clic; después de pagar te diré de qué trata."
+    },
+    {
+      "id": "ib-scene",
+      "name": "Mostrar una escena en lugar de declarar una emoción",
+      "description": "Una acción y una consecuencia permiten que el lector experimente una situación. La emoción declarada de forma abstracta no produce necesariamente esa experiencia.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo", "ib-cold"],
+      "locator": "Errores comunes y ejemplo de pisos vacíos",
+      "evidence": "interpretation",
+      "category": "storytelling",
+      "tags": ["escena", "emoción", "concreción"],
+      "channels": ["storytelling", "email", "newsletter", "script"],
+      "objectives": ["relationship", "sale"],
+      "audiences": ["all"],
+      "applications": [
+        "Usar un detalle observado y una acción con consecuencias."
+      ],
+      "exceptions": [
+        "No dramatizar trauma ajeno ni inventar escenas como testimonios reales."
+      ],
+      "problems": ["Emociones enunciadas sin vivencia."],
+      "misuse": ["Confundir descripción recargada con escena relevante."],
+      "example": "Al llegar al taller, Ana vio que su cita y la del transportista tenían la misma hora.",
+      "counterexample": "Ana vivió una experiencia absolutamente transformadora e inolvidable."
+    },
+    {
+      "id": "ib-story-angle",
+      "name": "Buscar un ángulo comercial en lo cotidiano",
+      "description": "Una anécdota cercana puede hacer visible una idea de venta. El valor está en el ángulo que conecta lo ocurrido con un problema del lector, no en que la historia sea espectacular.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-system", "ib-cold"],
+      "locator": "Cierre sobre historias y ángulos; anécdota inmobiliaria",
+      "evidence": "interpretation",
+      "category": "storytelling",
+      "tags": ["historia", "ángulo", "relevancia"],
+      "channels": ["email", "newsletter", "storytelling", "social"],
+      "objectives": ["relationship", "sale"],
+      "audiences": ["all"],
+      "applications": ["Elegir una escena cuya enseñanza ilumine la oferta."],
+      "exceptions": [
+        "Un comprador que solo necesita una especificación puede no necesitar historia."
+      ],
+      "problems": ["Narración decorativa sin relación con el negocio."],
+      "misuse": ["Forzar cualquier anécdota a cualquier producto."],
+      "example": "Me equivoqué de tornillo por no mirar la referencia. Por eso el catálogo permite buscar por modelo.",
+      "counterexample": "Ayer llovió. Compra nuestro seguro porque sí."
+    },
+    {
+      "id": "ib-bridge",
+      "name": "Hacer visible el puente hacia la oferta",
+      "description": "La transición puede unir el significado de una historia con el siguiente paso comercial. Un enlace colocado al final no demuestra por sí solo esa relación.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-cold"],
+      "locator": "Paso de recuerdos de ventas a formación sobre emails",
+      "evidence": "interpretation",
+      "category": "structure",
+      "tags": ["transición", "oferta", "historia"],
+      "channels": ["email", "storytelling", "newsletter", "sales_page"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": [
+        "Explicar qué problema compartido resuelve el producto."
+      ],
+      "exceptions": ["Una pieza de relación puede terminar sin oferta."],
+      "problems": ["Cierre comercial pegado a una historia."],
+      "misuse": ["Añadir un sermón que rompe la escena."],
+      "example": "La confusión empezó al cambiar de turno. El registro compartido evita perder ese dato.",
+      "counterexample": "Y así terminó la excursión. Contrata ahora nuestra consultoría fiscal."
+    },
+    {
+      "id": "ib-routine",
+      "name": "Frecuencia como sistema, no como regla universal",
+      "description": "Bravo describe escribir cada día como un sistema propio. La utilidad operativa es sostener una relación editorial; no demuestra que todo público deba recibir un email diario.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-system"],
+      "locator": "Diferencia entre objetivos y sistema de envío",
+      "evidence": "documented",
+      "category": "email",
+      "tags": ["frecuencia", "sistema", "secuencia"],
+      "channels": ["email", "newsletter", "sequence"],
+      "objectives": ["relationship", "sale"],
+      "audiences": ["subscribers"],
+      "applications": [
+        "Mantener una cadencia sostenible y observar bajas y respuestas."
+      ],
+      "exceptions": [
+        "Respetar consentimiento, expectativas y capacidad de aportar algo útil."
+      ],
+      "problems": ["Cambios de frecuencia sin criterio."],
+      "misuse": ["Prometer más ventas solo por aumentar envíos."],
+      "example": "Recibirás el resumen de mantenimiento cada viernes, como acordamos al suscribirte.",
+      "counterexample": "Todos deben recibir tres ofertas al día, quieran o no."
+    },
+    {
+      "id": "ib-list",
+      "name": "Relación con una audiencia propia",
+      "description": "La lista permite comunicación continuada sin depender solo de descubrimiento algorítmico. La autonomía es relativa: siguen existiendo proveedores, consentimiento y entregabilidad.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Email Marketing: el poder está en la lista",
+      "evidence": "documented",
+      "category": "email",
+      "tags": ["lista", "relación", "email"],
+      "channels": ["email", "newsletter", "sequence"],
+      "objectives": ["relationship", "recovery"],
+      "audiences": ["subscribers", "customers"],
+      "applications": [
+        "Evaluar si el envío continúa una conversación esperada."
+      ],
+      "exceptions": [
+        "Una lista no implica permiso para cualquier comunicación."
+      ],
+      "problems": ["Tratar a suscriptores como tráfico anónimo."],
+      "misuse": ["Comprar direcciones y asumir interés."],
+      "example": "La semana pasada preguntasteis por el cambio de filtro. Hoy resolvemos las dos dudas más repetidas.",
+      "counterexample": "Te escribimos aunque no sabes quiénes somos ni de dónde sacamos tu correo."
+    },
+    {
+      "id": "ib-selection",
+      "name": "Diferenciar también selecciona clientes",
+      "description": "Un mensaje con una posición reconocible puede atraer al público adecuado y no gustar a todos. Esa selección debe responder al encaje con el servicio, no al deseo de provocar por provocar.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Personalidad, indiferencia y selección del cliente",
+      "evidence": "documented",
+      "category": "positioning",
+      "tags": ["diferenciación", "selección", "polarización"],
+      "channels": ["landing", "corporate", "email", "proposal"],
+      "objectives": ["lead", "sale"],
+      "audiences": ["all"],
+      "applications": ["Explicar límites y destinatarios del servicio."],
+      "exceptions": [
+        "No discriminar ni humillar al lector; marcas institucionales tienen otras obligaciones."
+      ],
+      "problems": ["Tratar de gustar a todo el mundo."],
+      "misuse": ["Sustituir posicionamiento por insultos."],
+      "example": "Trabajamos con talleres que quieren mantener su software actual; no vendemos un ERP nuevo.",
+      "counterexample": "Si no nos contratas es porque no entiendes nada."
+    },
+    {
+      "id": "ib-humor",
+      "name": "Humor al servicio del vínculo",
+      "description": "Los apartes humorísticos de ejemplos públicos alivian la exposición y construyen personalidad. Es una lectura de esos ejemplos, no una obligación de hacer reír para vender.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-cold", "ib-system"],
+      "locator": "Apartes sobre SMS y cierre hiperbólico del envío diario",
+      "evidence": "interpretation",
+      "category": "voice",
+      "tags": ["humor", "ironía", "tono"],
+      "channels": ["email", "newsletter", "social"],
+      "objectives": ["relationship"],
+      "audiences": ["all"],
+      "applications": [
+        "Comprobar si el humor ayuda a reconocer una experiencia compartida."
+      ],
+      "exceptions": [
+        "Duelo, reclamaciones, salud y riesgo financiero requieren especial prudencia."
+      ],
+      "problems": ["Texto distante sin identidad."],
+      "misuse": [
+        "Bromear a costa del cliente o distraer de condiciones esenciales."
+      ],
+      "example": "El filtro no se cambia solo. Lo he comprobado esperando tres semanas.",
+      "counterexample": "¿Has perdido dinero? Pues haberte reído un poco."
+    },
+    {
+      "id": "ib-imagination",
+      "name": "Dejar espacio a la imagen del lector",
+      "description": "En la anécdota de pisos vacíos, una explicación verbal permite imaginar un uso propio. La síntesis útil es elegir detalles que abran una imagen, no prescribir cada sensación.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-cold"],
+      "locator": "Relato inicial de los pisos sin amueblar",
+      "evidence": "interpretation",
+      "category": "storytelling",
+      "tags": ["imaginación", "detalle", "beneficio"],
+      "channels": ["product", "landing", "storytelling"],
+      "objectives": ["sale"],
+      "audiences": ["all"],
+      "applications": [
+        "Conectar una característica real con una situación de uso plausible."
+      ],
+      "exceptions": [
+        "No omitir especificaciones de seguridad ni prometer experiencias no acreditadas."
+      ],
+      "problems": ["Descripciones abstractas o sobreexplicadas."],
+      "misuse": [
+        "Presentar una escena imaginada como experiencia de un cliente real."
+      ],
+      "example": "La mesa se pliega contra la pared cuando necesitas despejar el paso.",
+      "counterexample": "Sentirás felicidad absoluta en cada rincón de tu maravilloso hogar."
+    },
+    {
+      "id": "ib-length",
+      "name": "La longitud depende del interés y la tarea",
+      "description": "Bravo defiende cartas largas frente a la idea de que nadie lee. La conclusión prudente es no recortar argumentos útiles por una cifra fija; sus resultados declarados no prueban una longitud óptima universal.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo"],
+      "locator": "Copywriting para podcast: comentarios sobre cartas de venta",
+      "evidence": "documented",
+      "category": "structure",
+      "tags": ["longitud", "argumentación", "ritmo"],
+      "channels": ["sales_page", "landing", "email", "article"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Conservar respuestas necesarias a dudas reales."],
+      "exceptions": [
+        "Un asunto o botón tiene restricciones de espacio y tarea distintas."
+      ],
+      "problems": ["Recorte mecánico que pierde información."],
+      "misuse": ["Alargar para parecer persuasivo."],
+      "example": "La página conserva las condiciones de instalación aunque aumenten su extensión.",
+      "counterexample": "Toda página debe tener exactamente 4000 palabras para vender."
+    },
+    {
+      "id": "ib-emotion",
+      "name": "Emoción vinculada a una situación real",
+      "description": "Bravo destaca provocar sensaciones frente a describir cualidades vacías. Para una auditoría ética, la emoción debe emerger de algo relevante y verdadero, sin inventar miedos ni explotar vulnerabilidades.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-abismo", "ib-mir"],
+      "locator": "Errores comunes; continuidad de la persuasión emocional",
+      "evidence": "interpretation",
+      "category": "persuasion",
+      "tags": ["emoción", "interés", "empatía"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Relacionar consecuencias prácticas con preocupaciones expresadas por el lector."
+      ],
+      "exceptions": [
+        "No dramatizar riesgos médicos o económicos para forzar una compra."
+      ],
+      "problems": ["Texto indiferenciado sin relevancia personal."],
+      "misuse": ["Suponer que la rabia o la controversia siempre ayudan."],
+      "example": "Puedes revisar la cita antes de salir de casa y evitar otro viaje en balde.",
+      "counterexample": "Si no compras hoy, decepcionarás a toda tu familia."
+    },
+    {
+      "id": "ib-authority",
+      "name": "Autoridad contextual, no solo personalidad",
+      "description": "La presentación de experiencia en sectores y una explicación del problema pueden contribuir a credibilidad. No equivale a demostrar que una venta se deba únicamente al texto.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-style"],
+      "locator": "Experiencia sectorial y relato del correo del CEO",
+      "evidence": "interpretation",
+      "category": "credibility",
+      "tags": ["autoridad", "prueba", "experiencia"],
+      "channels": ["landing", "email", "proposal", "corporate"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": [
+        "Relacionar experiencia acreditada con el problema concreto."
+      ],
+      "exceptions": ["Una anécdota de facturación no es evidencia causal."],
+      "problems": ["Autoridad basada solo en autoproclamarse experto."],
+      "misuse": ["Inventar clientes, cifras o avales."],
+      "example": "La propuesta explica qué parte del proceso se revisó y qué límites tuvo la revisión.",
+      "counterexample": "Somos los mayores expertos del mundo porque lo decimos nosotros."
+    },
+    {
+      "id": "ib-price-context",
+      "name": "Examinar precio y plazo como argumentos verificables",
+      "description": "En piezas públicas la oferta y su plazo forman parte del cierre. Esto permite analizar claridad de precio, acceso y condiciones; no permite reconstruir una metodología privada de precios ni afirmar que subirlos siempre vende más.",
+      "author": "Isra Bravo",
+      "sourceIds": ["ib-style"],
+      "locator": "Cierre de acceso a la lección con hora límite",
+      "evidence": "interpretation",
+      "category": "offer",
+      "tags": ["precio", "plazo", "objeciones", "oferta"],
+      "channels": ["offer", "email", "sales_page"],
+      "objectives": ["sale"],
+      "audiences": ["all"],
+      "applications": [
+        "Pedir precio total, impuestos, renovación y motivo real de cualquier plazo."
+      ],
+      "exceptions": [
+        "Si no se proporcionan condiciones, preguntar antes de recomendar un cambio de oferta."
+      ],
+      "problems": ["Fricción de compra y condiciones poco claras."],
+      "misuse": [
+        "Inventar descuentos o plazos para reproducir el cierre de un autor."
+      ],
+      "example": "La revisión cuesta 90 euros, IVA incluido. No incluye reparaciones.",
+      "counterexample": "Sube el precio e inventa una cuenta atrás: siempre funcionará."
+    },
+    {
+      "id": "ha-demand",
+      "name": "La demanda precede al adorno",
+      "description": "Halbert prioriza mercados con interés demostrado. El texto no corrige por sí solo una oferta que nadie necesita.",
+      "author": "Gary Halbert",
+      "sourceIds": ["halbert"],
+      "locator": "Boron Letters, capítulo 6: ejemplo de puestos de hamburguesas",
+      "evidence": "documented",
+      "category": "research",
+      "tags": ["demanda", "mercado", "público"],
+      "channels": ["all"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": ["Pedir señales de necesidad y compras previas."],
+      "exceptions": ["No confundir popularidad con encaje individual."],
+      "problems": ["Atribuir todo fallo comercial a la redacción."],
+      "misuse": ["Inventar demanda a partir de intuiciones."],
+      "example": "Diez clientes preguntaron por repuestos de este modelo; el mensaje responde a esa petición.",
+      "counterexample": "Si el titular es brillante, cualquier producto tendrá compradores."
+    },
+    {
+      "id": "sc-awareness",
+      "name": "Ajustar la explicación al conocimiento del comprador",
+      "description": "Distinguir conocimiento del problema, solución y producto ayuda a evitar tanto tecnicismos prematuros como explicaciones obvias. La sofisticación describe exposición a promesas, no la inteligencia del lector.",
+      "author": "Eugene Schwartz",
+      "sourceIds": ["schwartz"],
+      "locator": "Presentación editorial: tres pasos del sistema",
+      "evidence": "documented",
+      "category": "strategy",
+      "tags": ["conocimiento", "awareness", "sofisticación"],
+      "channels": ["all"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": ["Preguntar qué conoce ya el lector."],
+      "exceptions": [
+        "Un segmento puede mezclar varios estados; no inferirlos sin datos."
+      ],
+      "problems": ["Desajuste entre apertura y familiaridad del público."],
+      "misuse": ["Aumentar promesas sin evidencia en mercados saturados."],
+      "example": "Si ya tienes el modelo anterior, estas son las dos diferencias de compatibilidad.",
+      "counterexample": "Todos los lectores necesitan que les expliquemos desde cero qué es una factura."
+    },
+    {
+      "id": "og-facts",
+      "name": "Información y prueba frente a adjetivos vacíos",
+      "description": "Ogilvy enfatiza respeto al consumidor, información y veracidad. La afirmación debe ser examinable, no solo enfática.",
+      "author": "David Ogilvy",
+      "sourceIds": ["ogilvy"],
+      "locator": "Secciones Consumers y Research",
+      "evidence": "documented",
+      "category": "credibility",
+      "tags": ["hechos", "prueba", "adjetivos"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Vincular cada afirmación de superioridad con una base comprobable."
+      ],
+      "exceptions": ["Una cifra precisa sin procedencia tampoco es prueba."],
+      "problems": ["Autoproclamación sin información."],
+      "misuse": ["Tratar testimonios como garantía de resultados futuros."],
+      "example": "Incluye un depósito de 5 litros, según la ficha del fabricante.",
+      "counterexample": "El mejor depósito, absolutamente insuperable."
+    },
+    {
+      "id": "ho-test",
+      "name": "Contrastar hipótesis en pruebas reales",
+      "description": "Las campañas de prueba permiten observar respuesta. Un juicio editorial o un índice lingüístico no sustituyen un experimento comercial con diseño adecuado.",
+      "author": "Claude Hopkins",
+      "sourceIds": ["hopkins"],
+      "locator": "Scientific Advertising, capítulo 15",
+      "evidence": "documented",
+      "category": "testing",
+      "tags": ["test", "experimento", "conversión"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Separar hipótesis de resultados medidos y definir la métrica antes de probar."
+      ],
+      "exceptions": [
+        "No generalizar resultados de una muestra pequeña a todo mercado."
+      ],
+      "problems": ["Predicciones de conversión sin datos."],
+      "misuse": ["Presentar una puntuación de copy como tasa de compra."],
+      "example": "Hipótesis: aclarar el coste reducirá preguntas. Se contrastará con consultas y compras observadas.",
+      "counterexample": "Esta revisión garantiza un 23 % más de ventas."
+    },
+    {
+      "id": "ca-headline-test",
+      "name": "Titulares como hipótesis contrastables",
+      "description": "Bird recuerda el énfasis de Caples en pruebas. La auditoría propone variantes y razones, pero el ganador comercial depende de observación, no de una fórmula automática.",
+      "author": "John Caples",
+      "sourceIds": ["caples"],
+      "locator": "Recuerdo de Bird sobre Tested Advertising Methods",
+      "evidence": "interpretation",
+      "category": "testing",
+      "tags": ["titular", "asunto", "test"],
+      "channels": ["headline", "ad", "email"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": [
+        "Comparar variantes bajo el mismo objetivo y audiencia."
+      ],
+      "exceptions": ["Una prueba con poco volumen puede ser inconcluyente."],
+      "problems": ["Elegir asuntos solo por gusto."],
+      "misuse": ["Optimizar aperturas con engaño y perjudicar confianza."],
+      "example": "Compara un titular centrado en uso con otro centrado en compatibilidad.",
+      "counterexample": "El asunto más misterioso siempre convierte mejor."
+    },
+    {
+      "id": "su-continuity",
+      "name": "Continuidad entre frases",
+      "description": "El índice editorial de Sugarman destaca primera frase, continuidad y semillas de curiosidad. La aplicación aquí es revisar si cada unidad da una razón para seguir y conduce a una resolución.",
+      "author": "Joseph Sugarman",
+      "sourceIds": ["sugarman"],
+      "locator": "Índice: The First Sentence, The Slippery Slide, Seeds of Curiosity",
+      "evidence": "interpretation",
+      "category": "structure",
+      "tags": ["continuidad", "curiosidad", "ritmo"],
+      "channels": ["email", "sales_page", "storytelling"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Revisar transiciones y preguntas abiertas."],
+      "exceptions": ["Textos de consulta deben permitir lectura no lineal."],
+      "problems": ["Saltos argumentales."],
+      "misuse": ["Eliminar encabezados útiles para obligar a leer todo."],
+      "example": "El filtro estaba limpio. Por eso revisamos la entrada de aire.",
+      "counterexample": "Cada frase promete una sorpresa que nunca llega."
+    },
+    {
+      "id": "ke-process",
+      "name": "Separar borrador y revisión comercial",
+      "description": "La ficha editorial de Kennedy describe un proceso por etapas. Esta aplicación distingue preparar, redactar y revisar, sin atribuirle técnicas específicas no consultadas del libro.",
+      "author": "Dan Kennedy",
+      "sourceIds": ["kennedy"],
+      "locator": "Descripción editorial de The Ultimate Sales Letter, cuarta edición",
+      "evidence": "interpretation",
+      "category": "workflow",
+      "tags": ["proceso", "revisión", "carta"],
+      "channels": ["sales_page", "email", "proposal"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": [
+        "Revisar oferta, claridad y restricciones después del borrador."
+      ],
+      "exceptions": [
+        "El proceso no obliga a usar una carta larga en cada canal."
+      ],
+      "problems": ["Editar frases antes de aclarar el propósito."],
+      "misuse": ["Usar una plantilla como sustituto de investigación."],
+      "example": "Primero verificamos condiciones; después decidimos la apertura y el cierre.",
+      "counterexample": "Pulimos adjetivos sin saber qué se vende."
+    },
+    {
+      "id": "ci-social",
+      "name": "Prueba social auténtica y pertinente",
+      "description": "La conducta de otros puede orientar decisiones en incertidumbre. Debe ser real, autorizada, relevante y no presentarse como resultado garantizado.",
+      "author": "Robert Cialdini",
+      "sourceIds": ["cialdini"],
+      "locator": "Social Proof",
+      "evidence": "documented",
+      "category": "psychology",
+      "tags": ["prueba social", "testimonio", "credibilidad"],
+      "channels": ["landing", "offer", "sales_page", "email"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": ["Pedir permiso, procedencia y contexto de testimonios."],
+      "exceptions": ["No inventar testimonios si no existen."],
+      "problems": ["Afirmaciones sin corroboración."],
+      "misuse": ["Fabricar reseñas o insinuar que un caso es típico."],
+      "example": "Con autorización, el cliente explica qué problema resolvió y qué no cambió.",
+      "counterexample": "Añade cinco opiniones ficticias para que parezca fiable."
+    },
+    {
+      "id": "ci-scarcity",
+      "name": "Escasez solo cuando existe",
+      "description": "Una disponibilidad limitada puede afectar decisiones. Comunicarla exige que el límite sea real y que no se oculten condiciones.",
+      "author": "Robert Cialdini",
+      "sourceIds": ["cialdini"],
+      "locator": "Scarcity y aplicación ética",
+      "evidence": "documented",
+      "category": "psychology",
+      "tags": ["escasez", "urgencia", "plazo"],
+      "channels": ["offer", "landing", "email", "ad"],
+      "objectives": ["sale"],
+      "audiences": ["all"],
+      "applications": ["Solicitar motivo y fecha verificable del límite."],
+      "exceptions": ["Si no hay límite no recomendar escasez."],
+      "problems": ["Presión sin justificación."],
+      "misuse": ["Contadores que se reinician o unidades inventadas."],
+      "example": "Podemos instalar dos equipos esta semana porque solo hay dos turnos libres.",
+      "counterexample": "Últimas dos unidades, aunque hay existencias ilimitadas."
+    },
+    {
+      "id": "be-reasons",
+      "name": "Razones para elegir, creer y actuar",
+      "description": "La síntesis secundaria de Bencivenga organiza tres dudas: por qué esta solución, por qué creerla y por qué actuar. La última puede resolverse sin urgencia artificial.",
+      "author": "Gary Bencivenga",
+      "sourceIds": ["bencivenga"],
+      "locator": "Resumen de Bullet 9; original no recuperado en la ruta histórica",
+      "evidence": "interpretation",
+      "category": "persuasion",
+      "tags": ["razones", "objeciones", "prueba"],
+      "channels": ["offer", "sales_page", "landing", "proposal"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": ["Relacionar beneficio, evidencia y siguiente paso."],
+      "exceptions": ["Cuando falta prueba, preguntar y limitar la afirmación."],
+      "problems": ["Oferta atractiva pero poco creíble."],
+      "misuse": ["Inventar una razón para actuar hoy."],
+      "example": "Es compatible con tu modelo; adjuntamos la tabla; puedes pedir confirmación antes de comprar.",
+      "counterexample": "Es mejor porque sí y debes comprar antes de pensar."
+    },
+    {
+      "id": "jc-salesmanship",
+      "name": "Una propuesta comprensible y fácil de aceptar",
+      "description": "Carlton distingue la técnica de redacción de entender la venta: presentar qué se ofrece, por qué interesa y cómo conseguirlo.",
+      "author": "John Carlton",
+      "sourceIds": ["carlton"],
+      "locator": "Propuesta básica y pitch hablado",
+      "evidence": "documented",
+      "category": "offer",
+      "tags": ["oferta", "facilidad", "venta"],
+      "channels": ["offer", "cta", "landing", "proposal"],
+      "objectives": ["sale", "lead"],
+      "audiences": ["all"],
+      "applications": [
+        "Revisar si una persona ajena entiende producto y siguiente paso."
+      ],
+      "exceptions": ["Facilitar no significa omitir contratos o advertencias."],
+      "problems": ["Redacción hábil que no explica la compra."],
+      "misuse": [
+        "Eliminar información esencial para reducir fricción aparente."
+      ],
+      "example": "Elige el modelo, confirma la dirección y revisa el total antes de pagar.",
+      "counterexample": "Accede al universo de soluciones sin saber qué vas a contratar."
+    },
+    {
+      "id": "db-objections",
+      "name": "Investigar barreras antes de añadir incentivos",
+      "description": "Bird plantea preguntas sobre intereses, creencias y motivos de no respuesta. Un incentivo debe responder a la barrera real y sus condiciones han de ser comprobadas.",
+      "author": "Drayton Bird",
+      "sourceIds": ["bird"],
+      "locator": "Preguntas 148, 152 y siguientes",
+      "evidence": "documented",
+      "category": "research",
+      "tags": ["objeciones", "incentivos", "oferta", "riesgo"],
+      "channels": ["offer", "landing", "proposal", "email"],
+      "objectives": ["sale", "lead", "recovery"],
+      "audiences": ["all"],
+      "applications": ["Pedir dudas reales y restricciones del comprador."],
+      "exceptions": ["Un descuento no resuelve falta de compatibilidad."],
+      "problems": ["Responder a objeciones inventadas."],
+      "misuse": ["Añadir una garantía que la empresa no ofrece."],
+      "example": "Si preocupa la compatibilidad, ofrece comprobar la referencia antes de hablar de descuentos.",
+      "counterexample": "Nadie compra: inventemos una devolución ilimitada."
+    },
+    {
+      "id": "rc-reader",
+      "name": "Partir de la preocupación del lector",
+      "description": "La reseña de Collier destaca relacionar la oferta con lo que el destinatario ya desea o se pregunta. Se conserva como síntesis secundaria, no como cita literal.",
+      "author": "Robert Collier",
+      "sourceIds": ["collier"],
+      "locator": "Reseña: conversación y carta cercana",
+      "evidence": "interpretation",
+      "category": "relevance",
+      "tags": ["lector", "empatía", "apertura"],
+      "channels": ["email", "landing", "sales_page", "proposal"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Usar preguntas recogidas de clientes en lugar de empezar por la empresa."
+      ],
+      "exceptions": ["No fingir conocer pensamientos privados del lector."],
+      "problems": ["Presentación centrada solo en la marca."],
+      "misuse": ["Afirmar emociones del destinatario sin datos."],
+      "example": "¿La referencia de tu factura no coincide con la pieza? Podemos comprobarla.",
+      "counterexample": "Sabemos exactamente cómo te sientes cada noche."
+    },
+    {
+      "id": "ed-economy",
+      "name": "Economía sin pérdida de significado",
+      "description": "Heurística editorial original: reducir rodeos y repeticiones solo cuando no aportan precisión, énfasis o cohesión. No es una ley lingüística ni una atribución a Bravo.",
+      "author": "LTR Digital Solutions",
+      "sourceIds": ["ib-abismo", "ogilvy"],
+      "locator": "Síntesis editorial propia a partir de claridad y sustancia",
+      "evidence": "interpretation",
+      "category": "clarity",
+      "tags": ["redundancia", "nominalización", "pasiva", "verbosidad"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Probar un verbo directo y comparar significado."],
+      "exceptions": ["Conservar requisitos legales y terminología estable."],
+      "problems": ["Rodeos innecesarios."],
+      "misuse": ["Acortar a costa de hechos y condiciones."],
+      "example": "Revisamos el equipo antes de instalarlo.",
+      "counterexample": "Procedemos a llevar a cabo la realización de la revisión."
+    },
+    {
+      "id": "ed-rhythm",
+      "name": "Ritmo ajustado a la tarea",
+      "description": "Los umbrales de longitud son avisos de revisión, no prohibiciones. La legibilidad superficial no representa comprensión ni fuerza comercial.",
+      "author": "LTR Digital Solutions",
+      "sourceIds": ["inflesz", "ib-abismo"],
+      "locator": "Síntesis propia: límites de legibilidad y comentario sobre textos largos",
+      "evidence": "interpretation",
+      "category": "rhythm",
+      "tags": ["ritmo", "frase", "párrafo", "legibilidad"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Revisar unidades de sentido y lectura en voz alta."],
+      "exceptions": [
+        "Una frase larga puede sostener tensión o precisión contractual."
+      ],
+      "problems": ["Bloques difíciles de recorrer."],
+      "misuse": ["Cortar todas las frases a la misma longitud."],
+      "example": "El texto alterna explicación y pausa cuando cambia la idea.",
+      "counterexample": "Cinco palabras. Siempre cinco palabras. Sin ninguna razón."
+    },
+    {
+      "id": "ed-patterns",
+      "name": "Patrones estilísticos no equivalen a autoría IA",
+      "description": "Repeticiones retóricas y homogeneidad pueden justificar revisión, no identificar el origen de un texto. Sin corpus calibrado no se informa probabilidad de autoría.",
+      "author": "LTR Digital Solutions",
+      "sourceIds": ["inflesz"],
+      "locator": "Política editorial propia; la referencia delimita alcance de mediciones superficiales, no valida detección IA",
+      "evidence": "hypothesis",
+      "category": "naturalness",
+      "tags": ["patrones", "ia", "naturalidad", "conectores"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": ["Evaluar cada repetición y su función antes de editar."],
+      "exceptions": ["Paralelismos y listas pueden ser deliberados y útiles."],
+      "problems": ["Ritmo monótono o contrastes vacíos."],
+      "misuse": ["Acusar de uso de IA a partir de conectores."],
+      "example": "Se señala una estructura repetida y se pide comprobar su aporte.",
+      "counterexample": "Este texto tiene un 97 % de probabilidad de haberlo escrito una IA."
+    },
+    {
+      "id": "ed-truth",
+      "name": "Preservar hechos y restricciones",
+      "description": "Política editorial propia: no crear garantías, pruebas, precios o resultados. La comparación automática solo señala pérdidas literales y números; los cambios de significado necesitan revisión semántica.",
+      "author": "LTR Digital Solutions",
+      "sourceIds": ["ogilvy", "cialdini"],
+      "locator": "Síntesis ética propia basada en veracidad y persuasión ética",
+      "evidence": "interpretation",
+      "category": "ethics",
+      "tags": ["hechos", "restricciones", "humanización", "comparación"],
+      "channels": ["all"],
+      "objectives": ["all"],
+      "audiences": ["all"],
+      "applications": [
+        "Inventariar datos y condiciones antes y después de reescribir."
+      ],
+      "exceptions": [
+        "Corregir un hecho solo con confirmación expresa del propietario."
+      ],
+      "problems": ["Reescritura fluida que cambia el contrato."],
+      "misuse": ["Tratar coincidencia de cifras como equivalencia semántica."],
+      "example": "Conserva el precio de 90 euros y la exclusión de reparaciones.",
+      "counterexample": "Convierte una revisión de pago en una reparación gratuita con garantía inventada."
+    }
+  ]
+}

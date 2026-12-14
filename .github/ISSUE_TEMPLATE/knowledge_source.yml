@@ -1,0 +1,23 @@
+name: Knowledge/source correction
+description: Request a correction or addition to provenance, attribution or methodology
+labels: [knowledge]
+body:
+  - type: input
+    id: principle
+    validations:
+      required: true
+    attributes:
+      label: Principle or source ID
+  - type: textarea
+    id: issue
+    validations:
+      required: true
+    attributes:
+      label: What is inaccurate or missing?
+  - type: textarea
+    id: source
+    validations:
+      required: true
+    attributes:
+      label: Legitimate source
+      description: Public URL or bibliographic citation. Do not submit copyrighted text you cannot license.

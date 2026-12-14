@@ -1,0 +1,8 @@
+{
+  "name": "copy-audit",
+  "version": "1.0.0",
+  "description": "Evidence-led Spanish commercial copy auditing, local MCP and editorial skill",
+  "author": { "name": "LTR Digital Solutions" },
+  "repository": "https://github.com/ltr-digital-solutions/mcp-copy-audit",
+  "license": "MIT"
+}
